@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+*.log
+fraud_detection/ml_model/PS_20174392719_1491204439457_log.csv
+fraud_detection/ml_model/creditcard.csv

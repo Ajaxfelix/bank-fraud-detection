@@ -1,0 +1,110 @@
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #0b1220;
+        color: white;
+        padding: 40px 20px;
+    }
+
+    .container {
+        max-width: 650px;
+        margin: auto;
+        background: #17243a;
+        padding: 35px;
+        border-radius: 14px;
+        border: 1px solid #263852;
+    }
+
+    h1 {
+        color: #38bdf8;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        color: #94a3b8;
+        margin-bottom: 30px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #cbd5e1;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 13px;
+        margin-bottom: 20px;
+        border: 1px solid #334155;
+        border-radius: 7px;
+        background: #0b1220;
+        color: white;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        background: #0284c7;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0369a1;
+    }
+
+    .back {
+        display: inline-block;
+        margin-top: 22px;
+        color: #38bdf8;
+        text-decoration: none;
+    }
+
+    .errors {
+        color: #fb7185;
+        margin-bottom: 15px;
+    }
+</style>
+�
+
+�
+
+�
+
+<h1>Add New Transaction</h1>
+
+<p class="subtitle">
+    Enter bank transfer details for fraud detection.
+</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    {% if form.errors %}
+        <div class="errors">
+            Please correct the errors below.
+            {{ form.errors }}
+        </div>
+    {% endif %}
+
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">
+            {{ field.label }}
+        </label>
+
+        {{ field }}
+    {% endfor %}
+
+    <button type="submit">Submit Transaction</button>
+</form>
+
+<a href="/" class="back">← Back to Dashboard</a>

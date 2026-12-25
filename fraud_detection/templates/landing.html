@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureBank | Fraud Detection System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b1220;
+            color: white;
+        }
+
+        nav {
+            padding: 25px 8%;
+            background: #111c30;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            max-width: 750px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #aab8cc;
+            max-width: 650px;
+            line-height: 1.8;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .features {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #17243a;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #263852;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aab8cc;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">SecureBank</div>
+</nav>
+
+<section class="hero">
+    <h1>Protecting Bank Transfers with <span>Artificial Intelligence</span></h1>
+
+    <p>
+        SecureBank is a machine learning-based fraud detection system
+        designed to analyse bank transfers, identify suspicious
+        transactions, and improve transaction security.
+    </p>
+
+   <a href="/dashboard/" class="button">Launch Dashboard →</a>
+</section>
+
+<section class="features">
+    <h2>Our Key Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="card">
+            <h3>Fraud Detection</h3>
+            <p>Uses machine learning to classify transactions as fraudulent or legitimate.</p>
+        </div>
+
+        <div class="card">
+            <h3>Transaction Monitoring</h3>
+            <p>Records submitted transactions and displays their detection results.</p>
+        </div>
+
+        <div class="card">
+            <h3>Activity Logs</h3>
+            <p>Keeps records of important activities performed within the system.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    SecureBank | Machine Learning-Based Bank Transfer Fraud Detection System
+</footer>
+
+</body>
+</html>
